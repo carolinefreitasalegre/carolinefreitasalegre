@@ -14,3 +14,17 @@
   <img src="https://img.shields.io/badge/Entity_Framework_Core-6DB33F?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Dapper-2C2E3A?style=for-the-badge"/>
 </p>
+
+
+
+
+
+
+<div align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=carolinefreitasalegre&layout=compact&langs_count=8&hide_border=true&theme=transparent"
+    width="100%"
+    alt="Most used programming languages"
+  />
+</div>
+
